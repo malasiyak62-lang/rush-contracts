@@ -1,0 +1,22 @@
+[package]
+name = "solana-red-packet"
+version = "0.1.0"
+edition = "2021"
+description = "Native Solana program for red packet (red envelope) distribution"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "solana_red_packet"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+solana-program = "~1.18"
+borsh = "1.5"
+thiserror = "1.0"

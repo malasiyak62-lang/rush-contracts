@@ -1,0 +1,26 @@
+{
+  "name": "rushchat-redpacket-contracts",
+  "version": "1.0.0",
+  "description": "Red Packet smart contracts for RushChat",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:bsc-testnet": "hardhat run scripts/deploy.js --network bscTestnet",
+    "deploy:bsc-mainnet": "hardhat run scripts/deploy.js --network bscMainnet",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network ethereumSepolia",
+    "deploy:channel-creation:bsc-testnet": "hardhat run scripts/deploy-channel-creation.js --network bscTestnet",
+    "deploy:channel-creation:bsc-mainnet": "hardhat run scripts/deploy-channel-creation.js --network bscMainnet",
+    "verify:bsc-testnet": "hardhat run scripts/verify.js --network bscTestnet",
+    "verify:bsc-mainnet": "hardhat run scripts/verify.js --network bscMainnet",
+    "withdraw:bsc-testnet": "hardhat run scripts/withdraw.js --network bscTestnet",
+    "withdraw:bsc-mainnet": "hardhat run scripts/withdraw.js --network bscMainnet",
+    "withdraw:sepolia": "hardhat run scripts/withdraw.js --network ethereumSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}

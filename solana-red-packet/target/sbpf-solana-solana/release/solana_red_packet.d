@@ -1,0 +1,1 @@
+/Users/matt/Desktop/Cursor_APP/RushChat/contracts/solana-red-packet/target/sbpf-solana-solana/release/solana_red_packet.so: /Users/matt/Desktop/Cursor_APP/RushChat/contracts/solana-red-packet/src/lib.rs

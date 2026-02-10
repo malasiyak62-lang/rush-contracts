@@ -1,0 +1,1 @@
+/Users/matt/Desktop/Cursor_APP/RushChat/contracts/solana-channel-creation/target/sbpf-solana-solana/release/libsolana_channel_creation.rlib: /Users/matt/Desktop/Cursor_APP/RushChat/contracts/solana-channel-creation/src/lib.rs

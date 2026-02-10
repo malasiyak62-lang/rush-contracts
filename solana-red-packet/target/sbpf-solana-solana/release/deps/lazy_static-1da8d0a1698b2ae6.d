@@ -1,0 +1,8 @@
+/Users/matt/Desktop/Cursor_APP/RushChat/contracts/solana-red-packet/target/sbpf-solana-solana/release/deps/liblazy_static-1da8d0a1698b2ae6.rmeta: /Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs /Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs
+
+/Users/matt/Desktop/Cursor_APP/RushChat/contracts/solana-red-packet/target/sbpf-solana-solana/release/deps/liblazy_static-1da8d0a1698b2ae6.rlib: /Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs /Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs
+
+/Users/matt/Desktop/Cursor_APP/RushChat/contracts/solana-red-packet/target/sbpf-solana-solana/release/deps/lazy_static-1da8d0a1698b2ae6.d: /Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs /Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs
+
+/Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/lib.rs:
+/Users/matt/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lazy_static-1.5.0/src/inline_lazy.rs:
